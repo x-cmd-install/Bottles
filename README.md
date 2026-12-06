@@ -14,12 +14,12 @@ x install Bottles
 
 ## Code insight
 
-Total: **72,281** lines of code across **473** files in the top 5 languages.
+Total: **72,455** lines of code across **473** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 68,843 | 3,357 | 13,305 | 376 |
-| Autoconf | 979 | 0 | 1 | 3 |
+| Python | 68,994 | 3,360 | 13,323 | 376 |
+| Autoconf | 1,002 | 0 | 1 | 3 |
 | Svg | 656 | 0 | 2 | 69 |
 | Meson | 601 | 4 | 65 | 22 |
 | Json | 526 | 0 | 0 | 3 |
@@ -32,27 +32,27 @@ Total: **72,281** lines of code across **473** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `67.7` (2026-11-17)
-- **Last commit**: 2026-12-04
+- **Latest**: `67.10` (2026-12-05)
+- **Last commit**: 2026-12-05
 
 ## Popularity
 
-- **Stars**: 9,127 · **Forks**: 392 · **Open issues**: 3,266 · **Contributors**: 420
+- **Stars**: 9,128 · **Forks**: 392 · **Open issues**: 3,267 · **Contributors**: 420
 
 ## Totals (cumulative)
 
-- **Releases**: 234 · **Merged PRs**: 1060 · **Open PRs**: 2 · **Closed issues**: 3236 · **Open issues**: 30 · **Commits**: 7307
+- **Releases**: 237 · **Merged PRs**: 1061 · **Open PRs**: 1 · **Closed issues**: 3244 · **Open issues**: 23 · **Commits**: 7319
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 1 | 4 | 1 | 8 | 19 | 43 |
-| last60d | 2026-10-06 | 3 | 13 | 2 | 45 | 23 | 206 |
-| 90d | 2026-09-06 | 5 | 23 | 2 | 92 | 28 | 281 |
-| last180d | 2026-06-08 | 25 | 90 | 2 | 235 | 28 | 591 |
-| 360d | 2025-12-10 | 33 | 134 | 2 | 402 | 28 | 766 |
-| last720d | 2024-12-15 | 45 | 230 | 2 | 754 | 29 | 1514 |
+| 30d | 2026-11-06 | 4 | 4 | 0 | 12 | 15 | 44 |
+| last60d | 2026-10-07 | 6 | 14 | 1 | 50 | 18 | 196 |
+| 90d | 2026-09-07 | 8 | 22 | 1 | 95 | 23 | 277 |
+| last180d | 2026-06-09 | 28 | 91 | 1 | 240 | 23 | 602 |
+| 360d | 2025-12-11 | 36 | 135 | 1 | 407 | 23 | 771 |
+| last720d | 2024-12-16 | 48 | 231 | 1 | 761 | 23 | 1526 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for Bottles lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261205.yml` · 2026-12-05T07:27:21Z._
+_Snapshot: `data/card/261206.yml` · 2026-12-06T07:13:16Z._
