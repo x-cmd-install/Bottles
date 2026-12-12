@@ -37,22 +37,22 @@ Total: **73,064** lines of code across **474** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 9,148 · **Forks**: 396 · **Open issues**: 3,270 · **Contributors**: 419
+- **Stars**: 9,153 · **Forks**: 396 · **Open issues**: 3,271 · **Contributors**: 420
 
 ## Totals (cumulative)
 
-- **Releases**: 238 · **Merged PRs**: 1061 · **Open PRs**: 5 · **Closed issues**: 3245 · **Open issues**: 25 · **Commits**: 7323
+- **Releases**: 238 · **Merged PRs**: 1061 · **Open PRs**: 5 · **Closed issues**: 3245 · **Open issues**: 26 · **Commits**: 7323
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-11 | 5 | 2 | 4 | 10 | 15 | 48 |
-| last60d | 2026-10-12 | 7 | 14 | 4 | 45 | 20 | 200 |
-| 90d | 2026-09-12 | 7 | 20 | 5 | 86 | 24 | 281 |
-| last180d | 2026-06-14 | 29 | 91 | 5 | 238 | 25 | 606 |
-| 360d | 2025-12-16 | 37 | 131 | 5 | 406 | 25 | 775 |
-| last720d | 2024-12-21 | 49 | 226 | 5 | 755 | 25 | 1512 |
+| 30d | 2026-11-12 | 5 | 2 | 4 | 10 | 16 | 48 |
+| last60d | 2026-10-13 | 7 | 14 | 4 | 44 | 21 | 200 |
+| 90d | 2026-09-13 | 7 | 18 | 5 | 82 | 24 | 281 |
+| last180d | 2026-06-15 | 29 | 91 | 5 | 236 | 26 | 606 |
+| 360d | 2025-12-17 | 37 | 130 | 5 | 403 | 26 | 775 |
+| last720d | 2024-12-22 | 49 | 226 | 5 | 753 | 26 | 1512 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for Bottles lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261211.yml` · 2026-12-11T14:52:07Z._
+_Snapshot: `data/card/261212.yml` · 2026-12-12T14:40:29Z._
