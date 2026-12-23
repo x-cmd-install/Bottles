@@ -33,26 +33,26 @@ Total: **73,637** lines of code across **476** files in the top 5 languages.
 ## Release
 
 - **Latest**: `67.12` (2026-12-13)
-- **Last commit**: 2026-12-15
+- **Last commit**: 2026-12-22
 
 ## Popularity
 
-- **Stars**: 9,170 · **Forks**: 398 · **Open issues**: 3,281 · **Contributors**: 424
+- **Stars**: 9,169 · **Forks**: 399 · **Open issues**: 3,281 · **Contributors**: 424
 
 ## Totals (cumulative)
 
-- **Releases**: 239 · **Merged PRs**: 1064 · **Open PRs**: 0 · **Closed issues**: 3259 · **Open issues**: 22 · **Commits**: 7345
+- **Releases**: 239 · **Merged PRs**: 1064 · **Open PRs**: 1 · **Closed issues**: 3259 · **Open issues**: 22 · **Commits**: 7346
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-22 | 5 | 4 | 0 | 15 | 12 | 41 |
-| last60d | 2026-10-23 | 8 | 13 | 0 | 42 | 17 | 135 |
-| 90d | 2026-09-23 | 8 | 18 | 0 | 79 | 18 | 287 |
-| last180d | 2026-06-25 | 30 | 93 | 0 | 245 | 22 | 626 |
-| 360d | 2025-12-27 | 38 | 131 | 0 | 406 | 22 | 790 |
-| last720d | 2025-01-01 | 50 | 225 | 0 | 753 | 22 | 1508 |
+| 30d | 2026-11-23 | 5 | 4 | 1 | 14 | 12 | 42 |
+| last60d | 2026-10-24 | 8 | 13 | 1 | 42 | 17 | 136 |
+| 90d | 2026-09-24 | 8 | 18 | 1 | 79 | 18 | 288 |
+| last180d | 2026-06-26 | 30 | 93 | 1 | 245 | 22 | 627 |
+| 360d | 2025-12-28 | 38 | 131 | 1 | 405 | 22 | 791 |
+| last720d | 2025-01-02 | 50 | 224 | 1 | 752 | 22 | 1508 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for Bottles lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261222.yml` · 2026-12-22T06:31:57Z._
+_Snapshot: `data/card/261223.yml` · 2026-12-23T05:50:57Z._
