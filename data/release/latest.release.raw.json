@@ -1,9 +1,9 @@
 {
-  "url": "https://api.github.com/repos/bottlesdevs/Bottles/releases/480465444",
-  "assets_url": "https://api.github.com/repos/bottlesdevs/Bottles/releases/480465444/assets",
-  "upload_url": "https://uploads.github.com/repos/bottlesdevs/Bottles/releases/480465444/assets{?name,label}",
-  "html_url": "https://github.com/bottlesdevs/Bottles/releases/tag/67.12",
-  "id": 480465444,
+  "url": "https://api.github.com/repos/bottlesdevs/Bottles/releases/497429320",
+  "assets_url": "https://api.github.com/repos/bottlesdevs/Bottles/releases/497429320/assets",
+  "upload_url": "https://uploads.github.com/repos/bottlesdevs/Bottles/releases/497429320/assets{?name,label}",
+  "html_url": "https://github.com/bottlesdevs/Bottles/releases/tag/67.13",
+  "id": 497429320,
   "author": {
     "login": "mirkobrombin",
     "id": 9479903,
@@ -25,32 +25,32 @@
     "user_view_type": "public",
     "site_admin": false
   },
-  "node_id": "RE_kwDOBl_qpc4co1Ik",
-  "tag_name": "67.12",
-  "target_commitish": "7a90a6c6c7454fcd32e3b25c2cdcc8238b8dca10",
-  "name": "67.12",
+  "node_id": "RE_kwDOBl_qpc4dpitI",
+  "tag_name": "67.13",
+  "target_commitish": "main",
+  "name": "67.13",
   "draft": false,
   "immutable": false,
   "prerelease": false,
-  "created_at": "2026-12-13T13:52:14Z",
-  "updated_at": "2026-12-13T13:54:59Z",
-  "published_at": "2026-12-13T13:54:51Z",
+  "created_at": "2026-12-25T14:05:43Z",
+  "updated_at": "2026-12-25T14:59:40Z",
+  "published_at": "2026-12-25T14:59:29Z",
   "assets": [
 
   ],
-  "tarball_url": "https://api.github.com/repos/bottlesdevs/Bottles/tarball/67.12",
-  "zipball_url": "https://api.github.com/repos/bottlesdevs/Bottles/zipball/67.12",
-  "body": "- Build development Flatpaks for ARM64 alongside x86_64.\n- Keep bottles with the same name visible and distinguish them by their paths.\n- Skip FVS2 initialization for bottles using legacy versioning.\n- Launch programs through drive mappings whose Unix paths contain a colon.\n- Link Proton's ICU DLLs for .NET programs while preserving existing custom links.\n- Expose the Windows user directory to installer scripts as `!bottle_userdir`.\n- Apply a template to an existing bottle and install its missing dependencies.\n- Honor Continue Offline during startup.\n- Include more interface strings in the translation catalog and link to Weblate from the README.\n\n<!-- install-badges -->\n\n## Get Bottles\n\n[![Download on Flathub](https://flathub.org/api/badge?svg&locale=en)](https://flathub.org/apps/com.usebottles.bottles)\n[![Get it with cpak](https://cpak.it/badges/get-it-with-cpak.svg)](https://cpak.it/store/Utilities/github.com/bottlesdevs/bottles)",
+  "tarball_url": "https://api.github.com/repos/bottlesdevs/Bottles/tarball/67.13",
+  "zipball_url": "https://api.github.com/repos/bottlesdevs/Bottles/zipball/67.13",
+  "body": "- Choose how to launch programs opened from the file manager, including without the dedicated sandbox\n- Find Steam prefixes that use Flatpak Proton versions\n- Remove installed fonts from a bottle\n- Remove both the 32-bit and 64-bit Visual C++ runtimes when uninstalling the dependency\n- Update the dependency catalog with repaired downloads and installers\n\n<!-- install-badges -->\n\n## Get Bottles\n\n[![Download on Flathub](https://flathub.org/api/badge?svg&locale=en)](https://flathub.org/apps/com.usebottles.bottles)\n[![Get it with cpak](https://cpak.it/badges/get-it-with-cpak.svg)](https://cpak.it/store/Utilities/github.com/bottlesdevs/bottles)",
   "reactions": {
-    "url": "https://api.github.com/repos/bottlesdevs/Bottles/releases/480465444/reactions",
+    "url": "https://api.github.com/repos/bottlesdevs/Bottles/releases/497429320/reactions",
     "total_count": 10,
     "+1": 3,
     "-1": 0,
-    "laugh": 0,
-    "hooray": 0,
+    "laugh": 1,
+    "hooray": 2,
     "confused": 0,
-    "heart": 7,
-    "rocket": 0,
-    "eyes": 0
+    "heart": 2,
+    "rocket": 1,
+    "eyes": 1
   }
 }
