@@ -47,12 +47,12 @@ Total: **74,023** lines of code across **476** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 6 | 4 | 0 | 17 | 7 | 64 |
-| last60d | 2026-11-01 | 8 | 9 | 0 | 36 | 14 | 148 |
-| 90d | 2026-10-02 | 9 | 18 | 0 | 74 | 15 | 277 |
-| last180d | 2026-07-04 | 31 | 91 | 0 | 248 | 19 | 648 |
-| 360d | 2026-01-05 | 39 | 132 | 0 | 405 | 19 | 812 |
-| last720d | 2025-01-10 | 51 | 215 | 0 | 748 | 19 | 1496 |
+| 30d | 2026-12-02 | 6 | 4 | 0 | 17 | 6 | 64 |
+| last60d | 2026-11-02 | 8 | 9 | 0 | 36 | 14 | 148 |
+| 90d | 2026-10-03 | 9 | 18 | 0 | 73 | 15 | 277 |
+| last180d | 2026-07-05 | 31 | 91 | 0 | 245 | 19 | 648 |
+| 360d | 2026-01-06 | 39 | 132 | 0 | 400 | 19 | 812 |
+| last720d | 2025-01-11 | 51 | 214 | 0 | 747 | 19 | 1496 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for Bottles lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261231.yml` · 2026-12-31T06:00:36Z._
+_Snapshot: `data/card/270101.yml` · 2027-01-01T06:31:08Z._
